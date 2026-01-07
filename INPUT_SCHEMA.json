@@ -1,0 +1,48 @@
+{
+  "title": "TDLR TABS Scraper Actor",
+  "description": "Scrapes detailed project data from Texas TDLR TABS project pages",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "projectNumbers": {
+      "title": "Project Numbers",
+      "type": "array",
+      "description": "Array of TDLR project numbers to scrape (e.g., ['TABS2026008685', 'TABS2026008686'])",
+      "editor": "json",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Maximum number of parallel requests",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "retries": {
+      "title": "Retries",
+      "type": "integer",
+      "description": "Number of retries on failure",
+      "default": 3,
+      "minimum": 0,
+      "maximum": 10
+    },
+    "webhookUrl": {
+      "title": "Webhook URL",
+      "type": "string",
+      "description": "URL to send results when complete",
+      "editor": "textfield",
+      "nullable": true
+    },
+    "webhookPayload": {
+      "title": "Webhook Payload",
+      "type": "object",
+      "description": "Additional data to include in webhook call",
+      "editor": "json",
+      "nullable": true
+    }
+  },
+  "required": ["projectNumbers"]
+}

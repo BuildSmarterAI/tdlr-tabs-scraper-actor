@@ -1,0 +1,18 @@
+{
+  "name": "tdlr-tabs-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scrapes detailed TDLR project data from individual project pages",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "apify": "^3.1.0",
+    "crawlee": "^3.5.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "echo 'No tests configured'"
+  },
+  "author": ""
+}

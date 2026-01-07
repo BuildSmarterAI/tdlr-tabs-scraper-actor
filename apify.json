@@ -1,0 +1,11 @@
+{
+  "name": "tdlr-tabs-scraper",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "env": null,
+  "defaultRunOptions": {
+    "build": "latest",
+    "memoryMbytes": 2048,
+    "timeoutSecs": 3600
+  }
+}
